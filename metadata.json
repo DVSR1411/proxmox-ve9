@@ -1,0 +1,19 @@
+{
+  "name": "dvsr1411/proxmox-ve9",
+  "description": "Proxmox VE 9.1.1 (Debian 13 trixie) for VMware Workstation/Fusion via the vmware_desktop provider. BIOS, SATA disk, e1000e NIC, open-vm-tools, nested virtualization enabled.",
+  "versions": [
+    {
+      "version": "9.1.1",
+      "providers": [
+        {
+          "name": "vmware_desktop",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "url": "https://github.com/DVSR1411/proxmox-ve9/releases/download/v9.1.1/dvsr1411-proxmox-ve9.box",
+          "checksum_type": "sha256",
+          "checksum": "21da017c7ec4b6415e27128ee808c8ef296999ddb3037a8a0b7411b31ffb893b"
+        }
+      ]
+    }
+  ]
+}
